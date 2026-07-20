@@ -1,4 +1,4 @@
-# 🛡️ CiperShield
+# 🛡️ CipherShield
 
 > **AI-Powered Quantum-Resistant Crypto Wallet for the Future of Secure Digital Finance**
 
